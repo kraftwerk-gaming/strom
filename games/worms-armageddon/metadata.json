@@ -1,0 +1,13 @@
+{
+  "android": {
+    "backend": "unsupported",
+    "reason": "a Linux x86_64 ELF needs box64 plus a glibc rootfs, and no Android runtime app exposes a way to launch one",
+    "schema": 1
+  },
+  "cids": [
+    "bafybeigphclaw7jy6ptca3mbrhafh3ejdb2vqh4gmgksh66k7mlf5jrvga"
+  ],
+  "description": "Worms Armageddon (Team17 1999, GOG 3.8.1, via WORMHEAD)",
+  "runtime": "native",
+  "year": 1999
+}
