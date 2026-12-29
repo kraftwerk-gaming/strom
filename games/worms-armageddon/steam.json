@@ -1,0 +1,34 @@
+{
+  "developers": [
+    "Team17"
+  ],
+  "genres": [
+    "Strategy"
+  ],
+  "hero": "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/217200/header.jpg?t=1798035233",
+  "long": "As a famous worm once said: \u201cC'mon, there's crime to cause- I mean, err, fight.\u201d\n\nThe iconic intrepid invertebrates return with a vengeance in the fan-favourite classic Worms\u2122 Armageddon. Relive their glory days once again as you blast your way into enemy territory, sweep the field and remain the last worm standing.\n\nA Blast From the Past\nRediscover the classic with over 55 iconically weird weapons and tools including Earthquake, Freeze and French Sheep Strike. But it\u2019s not all fun and games: combine absurd artillery with serious strategy to dominate the field, blast your enemies off the map and win the war!\n\nA Classic That Never Gets Old\nBlast your way through single-player Deathmatch plus an exciting 40+ mission campaign. Master tactics using five special training modes including Sheep Racing, Crazy Crates and Advanced Weapon Training. And if you\u2019ve not had enough, send your friends to the drink in online multi-player mode.",
+  "lutris": "https://lutris.net/games/worms-armageddon/",
+  "name": "Worms Armageddon",
+  "screenshots": [
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/217200/ss_45b7244cd34b97ed08adde4fc462304f137891d1.1920x1080.jpg?t=1798035233",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/217200/ss_e8489d04392da9438aff33f43d1c6a942e29f6c4.1920x1080.jpg?t=1798035233",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/217200/ss_9b2f792468d94ffe17201fe72a919341d2274a6a.1920x1080.jpg?t=1798035233",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/217200/ss_cdbf46a63b563d9618862bf1b40c389be3dd8581.1920x1080.jpg?t=1798035233",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/217200/ss_813b8a32376de9e0296a99728a0129953791c31e.1920x1080.jpg?t=1798035233",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/217200/ss_ab1831e65cc9c429a8527c7c12690db0be197394.1920x1080.jpg?t=1798035233",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/217200/ss_3476a7419b1f218e1ce267b7c6a1599c005051ff.1920x1080.jpg?t=1798035233",
+    "https://shared.akamai.steamstatic.com/store_item_assets/steam/apps/217200/ss_2ad1fef78039599bf190f2c18c2bea4809b733b8.1920x1080.jpg?t=1798035233"
+  ],
+  "short": "The iconic intrepid invertebrates return with a vengeance in the fan-favourite classic Worms\u2122 Armageddon. Relive their glory days once again as you blast your way into enemy territory, sweep their fields and remain the last worm standing.",
+  "steam_appid": 217200,
+  "tags": [
+    "Single-player",
+    "Multi-player",
+    "PvP",
+    "Online PvP",
+    "Shared/Split Screen PvP",
+    "Shared/Split Screen",
+    "Family Sharing"
+  ],
+  "year": 2013
+}
